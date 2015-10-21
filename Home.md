@@ -75,20 +75,21 @@ Call add contact
    500: Internal error. Try again later.
 
        
-### Send a message
+### Send a Message
 
 Send a message to given set of numbers. You can have up to 20 mobile numbers and minimum of 1 number in a single request. Mobile number should provide with the country code without ‘+’ sign and leading ‘0’ in the number. For an example, if number is 0778812345, then the format should be 94778812345.
 
 Include message class
-require_once 'Model/Message.php';
+
+`require_once 'Model/Message.php';`
 
 Init message model
 
-$message=new Model\Message(_senderId_,array(_msisdn1,msisdn2,..,msisdn20_),_message_);
+`$message=new Model\Message(_senderId_,array(_msisdn1,msisdn2,..,msisdn20_),_message_);`
 
 Send request
 
-$response=$client->messagesPost($message)
+`$response=$client->messagesPost($message)`
 
 **Response**
 
