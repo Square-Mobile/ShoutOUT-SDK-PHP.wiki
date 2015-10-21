@@ -32,7 +32,7 @@ Standard name for represent Mobile number.
 
 ## Methods
 
-Initialize the ShouOUT client as follow.
+Initialize the ShoutOUT client as follow.
 
 `require_once 'ShoutOUTClient.php';` //path to ShoutOUTClient.php
 
